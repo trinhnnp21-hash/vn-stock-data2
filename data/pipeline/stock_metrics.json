@@ -1,127 +1,140 @@
 {
- "latest": "2026-10-02",
- "metrics": {
-  "VCB": {
-   "ret30": -3.55,
-   "vol": 1.01,
-   "trend": "Sideway",
-   "slope_pct": -0.118,
-   "vol_trend": -16.8,
-   "last": 57.1,
-   "score": -3.75,
-   "rank": 5,
-   "rec": "⚠️ Theo dõi"
+ "data_date": "2026-12-22",
+ "excluded_zero_volume": [
+  "2026-11-24",
+  "2026-12-07",
+  "2026-12-09"
+ ],
+ "metrics": [
+  {
+   "ticker": "FPT",
+   "close": 47.8,
+   "return_30d": 2.03,
+   "volatility": 1.9,
+   "trend": "tăng",
+   "volume_trend": 0.67,
+   "day": 1.59,
+   "max_move": 3.81,
+   "sessions": 19,
+   "score": 2.07,
+   "group": "top"
   },
-  "VIC": {
-   "ret30": 4.43,
-   "vol": 2.31,
-   "trend": "Sideway",
-   "slope_pct": -0.055,
-   "vol_trend": -51.1,
-   "last": 224.0,
-   "score": 1.81,
-   "rank": 1,
-   "rec": "✅ Nên xem xét"
+  {
+   "ticker": "VNM",
+   "close": 53.9,
+   "return_30d": 3.06,
+   "volatility": 1.56,
+   "trend": "sideway",
+   "volume_trend": 0.88,
+   "day": 0.37,
+   "max_move": 3.72,
+   "sessions": 19,
+   "score": 1.96,
+   "group": "top"
   },
-  "VHM": {
-   "ret30": -7.49,
-   "vol": 1.78,
-   "trend": "Giảm",
-   "slope_pct": -0.332,
-   "vol_trend": 16.3,
-   "last": 67.9,
-   "score": -4.88,
-   "rank": 6,
-   "rec": "⚠️ Theo dõi"
+  {
+   "ticker": "VIC",
+   "close": 243.5,
+   "return_30d": -0.9,
+   "volatility": 2.15,
+   "trend": "tăng",
+   "volume_trend": 0.8,
+   "day": 0.0,
+   "max_move": 6.28,
+   "sessions": 19,
+   "score": 0.58,
+   "group": "top"
   },
-  "HPG": {
-   "ret30": -9.89,
-   "vol": 1.2,
-   "trend": "Giảm",
-   "slope_pct": -0.346,
-   "vol_trend": 17.6,
-   "last": 20.05,
-   "score": -8.96,
-   "rank": 10,
-   "rec": "❌ Tránh/chờ"
+  {
+   "ticker": "MBB",
+   "close": 17.5,
+   "return_30d": -3.31,
+   "volatility": 1.38,
+   "trend": "sideway",
+   "volume_trend": 0.95,
+   "day": 0.86,
+   "max_move": 2.82,
+   "sessions": 19,
+   "score": -2.41,
+   "group": "mid"
   },
-  "TCB": {
-   "ret30": 2.54,
-   "vol": 2.07,
-   "trend": "Sideway",
-   "slope_pct": -0.007,
-   "vol_trend": 21.7,
-   "last": 32.25,
-   "score": 1.21,
-   "rank": 2,
-   "rec": "✅ Nên xem xét"
+  {
+   "ticker": "TCB",
+   "close": 19.4,
+   "return_30d": -6.51,
+   "volatility": 2.47,
+   "trend": "sideway",
+   "volume_trend": 0.86,
+   "day": -0.26,
+   "max_move": 6.14,
+   "sessions": 19,
+   "score": -2.64,
+   "group": "mid"
   },
-  "MBB": {
-   "ret30": -7.95,
-   "vol": 1.18,
-   "trend": "Giảm",
-   "slope_pct": -0.264,
-   "vol_trend": -9.1,
-   "last": 19.1,
-   "score": -7.28,
-   "rank": 8,
-   "rec": "❌ Tránh/chờ"
+  {
+   "ticker": "HPG",
+   "close": 19.25,
+   "return_30d": -5.64,
+   "volatility": 1.39,
+   "trend": "sideway",
+   "volume_trend": 0.95,
+   "day": -0.52,
+   "max_move": 2.54,
+   "sessions": 19,
+   "score": -4.05,
+   "group": "mid"
   },
-  "VNM": {
-   "ret30": -9.34,
-   "vol": 1.16,
-   "trend": "Giảm",
-   "slope_pct": -0.216,
-   "vol_trend": -0.0,
-   "last": 57.3,
-   "score": -8.49,
-   "rank": 9,
-   "rec": "❌ Tránh/chờ"
+  {
+   "ticker": "VHM",
+   "close": 53.4,
+   "return_30d": -13.17,
+   "volatility": 3.12,
+   "trend": "giảm",
+   "volume_trend": 0.97,
+   "day": 0.0,
+   "max_move": 6.78,
+   "sessions": 19,
+   "score": -5.22,
+   "group": "mid"
   },
-  "FPT": {
-   "ret30": -4.33,
-   "vol": 1.39,
-   "trend": "Sideway",
-   "slope_pct": -0.126,
-   "vol_trend": -25.6,
-   "last": 62.1,
-   "score": -3.36,
-   "rank": 4,
-   "rec": "⚠️ Theo dõi"
+  {
+   "ticker": "BID",
+   "close": 23.65,
+   "return_30d": -21.43,
+   "volatility": 4.49,
+   "trend": "giảm",
+   "volume_trend": 0.94,
+   "day": -1.87,
+   "max_move": 18.06,
+   "sessions": 19,
+   "score": -5.78,
+   "group": "bottom"
   },
-  "MSN": {
-   "ret30": 1.0,
-   "vol": 1.31,
-   "trend": "Sideway",
-   "slope_pct": -0.008,
-   "vol_trend": 41.0,
-   "last": 70.7,
-   "score": 0.75,
-   "rank": 3,
-   "rec": "✅ Nên xem xét"
+  {
+   "ticker": "MSN",
+   "close": 63.1,
+   "return_30d": -8.68,
+   "volatility": 1.48,
+   "trend": "giảm",
+   "volume_trend": 0.9,
+   "day": 0.16,
+   "max_move": 3.82,
+   "sessions": 19,
+   "score": -6.88,
+   "group": "bottom"
   },
-  "BID": {
-   "ret30": -5.69,
-   "vol": 1.11,
-   "trend": "Sideway",
-   "slope_pct": -0.131,
-   "vol_trend": -0.7,
-   "last": 34.8,
-   "score": -5.41,
-   "rank": 7,
-   "rec": "⚠️ Theo dõi"
+  {
+   "ticker": "VCB",
+   "close": 45.4,
+   "return_30d": -9.74,
+   "volatility": 1.54,
+   "trend": "giảm",
+   "volume_trend": 1.23,
+   "day": 0.22,
+   "max_move": 4.22,
+   "sessions": 19,
+   "score": -7.31,
+   "group": "bottom"
   }
- },
- "ranking": [
-  "VIC",
-  "TCB",
-  "MSN",
-  "FPT",
-  "VCB",
-  "VHM",
-  "BID",
-  "MBB",
-  "VNM",
-  "HPG"
  ]
 }
